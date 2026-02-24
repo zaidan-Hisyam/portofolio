@@ -1,0 +1,10 @@
+# Database config
+config.php
+
+# Web server files
+.htaccess
+setup.sql
+
+# OS files
+.DS_Store
+Thumbs.db
